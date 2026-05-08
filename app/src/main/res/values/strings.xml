@@ -1,0 +1,35 @@
+<resources>
+    <string name="app_name" translatable="false">JC Components</string>
+    <string name="title_card">Consorcios Chain</string>
+    <string name="description_card">La plataforma se apoya junto con Inteligencia Artificial (de forma local) para las tareas mas tediosas, complicadas o aquellas donde realmente es necesaria. Además, te permite entregarles a tus vecinos, no solo una expensa clara, consisa y transparente, sino, la oportunidad de no solo ver facturas, expensas, archivos, juicios,etc, sino que además, les permite a ellos comunicar pagos para que de forma automatica, queden subidos, registrados, validados para automatizar la expensa.</string>
+    <string name="btn_buy_text">Comprar</string>
+    <string name="btn_skip_text">Saltar</string>
+    <string name="url_text">URL</string>
+    <string name="required_text">*Obligatorio</string>
+    <string name="password_text">Password</string>
+    <string name="enable_password_text">Enable Password</string>
+    <string name="text_fab_show">Show Fab</string>
+    <string name="text_red_btn">ROJO</string>
+    <string name="text_blue_btn">AZUL</string>
+    <string name="btn_text_green">VERDE</string>
+    <string name="hint_email">email</string>
+    <string name="email_user">mauro@gmail.com</string>
+    <string name="text_btn_notif">Button Image Notif</string>
+    <string name="text_img_view">Image View Card</string>
+    <string name="slider_value_from">0.0</string>
+    <string name="slider_value_to">10.0</string>
+    <string name="slider_default_value">0.5</string>
+    <string name="text_toast_history">Historial</string>
+    <string name="error_str_url_required">La Url es Obligatoria</string>
+    <string name="invalid_url">URL Inválida</string>
+    <string name="hide_fab">Hide Fab</string>
+    <string name="show_fab">Show Fab</string>
+    <string name="greeting_bye">Adiós!</string>
+    <string name="skip_button_dialog_alert">Saltar</string>
+    <string name="cancel_btn_dialog_alert">Cancelar</string>
+    <string name="ok_btn_dialog_alert">OK</string>
+    <string name="slider_value">Vol:%.1f</string>
+    <string name="message_success_event">!Evento Exitoso¡</string>
+    <string name="action_exit">Salir</string>
+    <string name="action_go">Ir</string>
+</resources>
